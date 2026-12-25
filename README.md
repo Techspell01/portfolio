@@ -36,7 +36,7 @@ update themselves.
 
 These are written by hand, so update them too:
 
-- "23 projects" and "12 live": the hero, "All 23 of them", the `<meta>` tags
+- "24 projects" and "12 live": the hero, "All 24 of them", the `<meta>` tags
   and `tools/og-card.html`
 - The six featured projects (`SELECTED WORK`), `EXPERIENCE` and `CONTACT`
 - The skills that get threads (`SK`) and the "Also" line (`ALSO`)
